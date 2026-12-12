@@ -50,7 +50,7 @@ a {
 }
 
 h1 {
-  font-size: 36px;
+  font-size: 48px;
   color: #1a202c;
   line-height: 1.25;
 }
@@ -274,7 +274,6 @@ header .row {
 
 .header__description--para {
   margin: 32px 0;
-  font-size: 16px;
 }
 
 .header__img {
@@ -407,6 +406,7 @@ FEATURES ↓
 
 .feature__cards {
   display: flex;
+  align-items: flex-start;
   flex-wrap: wrap;
 }
 
@@ -532,7 +532,6 @@ STEPS ↓
     display: flex;
     flex-direction: column;
     padding: 32px 0 32px 64px;
-    /* background-color: #7c8ba1; */
 }
 
 #steps .section__title {
@@ -555,6 +554,9 @@ STEPS ↓
 
 .step__description {
     margin-left: 24px;
+    display: flex;
+    flex-direction: column;
+    max-width: 320px;
 }
 
 .step__title {
@@ -584,6 +586,86 @@ VALUES ↓
   align-items: center;
 }
 
+.values__description,
+.values__img--mainwrapper {
+    width: 50%;
+}
+
+.values__description {
+    padding: 32px 64px 32px 0;
+}
+
+#values .section__title {
+    text-align: left;
+    line-height: 1.25;
+    margin-bottom: 32px;
+}
+
+#values .section__para {
+    font-size: 18px;
+    line-height: 1.625;
+    font-weight: 500;
+}
+
+.values__cards {
+    display: flex;
+}
+
+.values__card {
+    display: flex;
+    flex-direction: column;
+    margin-top: 32px;
+    margin-right: 32px;
+}
+
+.values__para {
+    margin-top: 16px;
+    line-height: 1.625;
+    color: #718096;
+}
+
+.values__icon--wrapper {
+    background-color: #9ae6b4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    border: none;
+    border-radius: 50%;
+}
+
+.values__icon {
+    width: 20px;
+    height: 20px;
+}
+
+.second--wrapper {
+    background-color:#feb2b2;
+}
+
+.values__card--title {
+    /* margin-top: 24px; */
+    display: flex;
+    align-items: center;
+}
+
+.values__title--name {
+    margin-left: 12px;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+#values .btn {
+    margin-top: 48px;
+}
+
+.values__img {
+    width: 100%;
+}
+
+
 /*
 
 PRICING ↓
@@ -595,6 +677,18 @@ PRICING ↓
   flex-direction: column;
   align-items: center;
 }
+
+/* .plan {
+
+}
+
+.plan__top {
+
+}
+
+.plan__title {
+
+} */
 
 /* 
 
@@ -653,6 +747,13 @@ MOBILE RESPONSIVENESS ↓
   }
   .feature__para {
     max-width: calc(566px / 3);
+  }
+  h1 {
+    font-size: 36px;
+  }
+  .header__description--para {
+  margin: 32px 0;
+  font-size: 16px;
   }
 }
 
