@@ -10,6 +10,9 @@
 
 html {
   scroll-behavior: smooth;
+  /* overflow-y: scroll; */
+  /* this prevents the nudge that happens when opening the menu */
+  /* But its not working so I don't know what else to try */
 }
 
 body {
@@ -416,6 +419,7 @@ FEATURES ↓
   display: flex;
   align-items: flex-start;
   flex-wrap: wrap;
+  margin-top: 40px;
 }
 
 .feature__card {
@@ -759,6 +763,8 @@ PRICING ↓
   padding-top: 2rem;
   padding-bottom: 2rem;
   line-height: 1.625;
+  width: 100%;
+  /* text-transform: uppercase; */
 }
 
 .plan:nth-child(2) {
@@ -823,8 +829,8 @@ PRICING ↓
   border-top-width: 2px;
   border-bottom-width: 2px;
   padding: 2rem;
-  flex: 1 1 0%;
-  width: 100%;
+  /* flex: 1 1 0%; */
+  width: 120%;
 }
 
 .plan:nth-child(2) .plan__middle {
@@ -1194,6 +1200,7 @@ footer {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
+  margin-top: 48px;
   z-index: 2;
 }
 
@@ -1306,41 +1313,179 @@ MOBILE RESPONSIVENESS ↓
   header .row {
     align-items: flex-end;
   }
+
   .header__img {
     max-width: 512px;
   }
+
   .header__customers--img {
     padding-right: 64px;
   }
+
   .header__img--wrapper {
     display: flex;
     justify-content: flex-end;
   }
+
   .feature__para {
     max-width: calc(566px / 3);
   }
+
   h1 {
     font-size: 36px;
   }
+
   .header__description--para {
     margin: 32px 0;
     font-size: 16px;
   }
+
+  .test__img {
+    width: 40%;
+  }
+
+  .test__description {
+    width: calc(100% - 40%);
+  }
 }
 
 @media (max-width: 1024px) {
+  .nav__links {
+    display: none;
+  }
+
   .btn__menu {
     display: block;
   }
+
   header .row {
     flex-direction: column;
     align-items: center;
   }
-  footer {
-    padding: 80px 32px;
+
+  .header__description,
+  .header__img--wrapper {
+    width: 100%;
+    max-width: 512px;
+    margin: 0 auto;
   }
+
+  .header__description {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  .header__description--para {
+    margin: 20px 0;
+  }
+
+  .header__customers--img {
+    padding-right: 0px;
+  }
+
+  .header__customers--title,
+  .header__img--wrapper {
+    margin-top: 48px;
+  }
+
+  .feature__cards {
+    max-width: 768px;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .feature__card {
+    width: calc(100% / 2);
+    /* padding: 32px 8px;
+    margin: 0 16px; */
+  }
+
+  .feature__title {
+    line-height: 1;
+  }
+
+  .feature__para {
+    max-width: none;
+  }
+
+  .section__para {
+    font-size: 16px;
+  }
+
+  #values .section__para {
+    font-size: 16px;
+  }
+
   .section__title {
     font-size: 36px;
+  }
+
+  .quality__description {
+    margin-right: 0;
+    padding-right: 48px;
+  }
+
+  .values__card {
+    margin-top: 2.5rem;
+  }
+
+  .values__cards {
+    max-width: 20rem;
+    flex-direction: column;
+  }
+
+  .plans {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .plan {
+    margin-right: 0;
+  }
+
+  #features .section__title,
+  #pricing .section__title {
+    font-size: 48px;
+  }
+
+  #testimonials .container,
+  #start .container {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  .test__description {
+    padding-left: 48px;
+  }
+
+  .start__row {
+    flex-direction: column;
+  }
+
+  .start__title {
+    text-align: center;
+    width: 100%;
+    max-width: 512px;
+  }
+
+  .start__buttons {
+    width: auto;
+    margin-top: 24px;
+  }
+
+  .start__button--1,
+  .start__button--2 {
+    padding: 16px 32px;
+  }
+
+  footer {
+    padding: 80px 32px;
   }
 }
 
@@ -1349,25 +1494,259 @@ MOBILE RESPONSIVENESS ↓
   #values .row {
     flex-direction: column-reverse;
   }
+
   #steps .row,
   #testimonials .row {
     flex-direction: column;
     align-items: center;
   }
+
   #pricing .row {
     margin-top: 40px;
   }
+
+  .quality__description,
+  .steps__description,
+  .values__description,
+  .test__description {
+    padding: 0;
+    margin-top: 64px;
+    text-align: center;
+  }
+
+  .quality__description,
+  .quality__img--wrapper,
+  .steps__description,
+  .steps__img--wrapper,
+  .steps__img,
+  .values__description,
+  .values__main--img,
+  .values__img--mainwrapper,
+  .test__description,
+  .test__img {
+    width: 100%;
+    max-width: 448px;
+  }
+
+  #quality .section__title,
+  #steps .section__title,
+  #values .section__title,
+  #testimonials .section__title {
+    text-align: center;
+  }
+
+  .section__para,
+  #values .section__para {
+    font-size: 14px;
+  }
+
+  .feature__cards {
+    flex-direction: column;
+  }
+
+  .feature__card {
+    width: auto;
+    max-width: 384px;
+  }
+
+  .step {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step__description {
+    margin-top: 12px;
+    margin-left: 0;
+  }
+
+  .values__cards {
+    margin: 0 64px;
+    align-items: center;
+  }
+
+  .values__card--title {
+    justify-content: center;
+  }
+
+  .values__card {
+    margin-right: 0;
+    align-items: center;
+    margin-top: 32px;
+  }
+
+  .footer__columns {
+    justify-content: flex-start;
+  }
+
+  .footer__column {
+    width: calc(100% / 3);
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+  }
+
+  .footer__copyright,
+  .footer__social--links {
+    margin-top: 32px;
+  }
 }
+
 
 @media (max-width: 640px) {
   .container {
     padding: 80px 0;
   }
+
   .nav__logo {
     margin: 8px 0;
     padding-bottom: 4px;
   }
+
   main {
     margin-bottom: 80px;
+  }
+
+  .header__email {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .header__email--input {
+    position: static;
+    padding: 16px 0;
+    padding-left: 32px;
+    line-height: 1.5;
+  }
+
+  .header__email--button {
+    width: 100%;
+    padding: 16px 0;
+    margin: 16px 0 0;
+    line-height: 1.5;
+  }
+  
+  .header__customers--title {
+    font-size: 14px;
+    letter-spacing: 0.05em;
+  }
+
+  #features .section__title,
+  #pricing .section__title,
+  #values .section__title {
+    font-size: 36px;
+    line-height: 1.25;
+  }
+
+  .feature__card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .feature__title {
+    line-height: 1;
+    letter-spacing: 0.025em;
+  }
+
+  .feature__description {
+    margin-left: 0;
+    margin-top: 16px;
+  }
+
+  .feature__para {
+    margin-top: 4px;
+  }
+
+  #quality .section__title,
+  #values .section__title,
+  #testimonials .section__title {
+    font-size: 30px;
+  }
+
+  .btn {
+    line-height: 1.5;
+  }
+
+  #steps .section__title {
+    font-size: 30px;
+    margin: 16px 0 0 0;
+    line-height: 1.25;
+  }
+
+  .steps__list {
+    margin-top: 16px;
+  }
+
+  .plan__price {
+    font-size: 36px;
+  }
+
+  .test__profile {
+    flex-direction: column;
+  }
+
+  .test__profile--details {
+    margin-left: 0;
+    margin-top: 8px;
+  }
+
+  .test__profile--img {
+    width: 64px;
+    height: 64px;
+  }
+
+  .test__name,
+  .test__role {
+    text-align: center;
+  }
+
+  .test__bottom {
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4px;
+  }
+
+  .test__buttons {
+    margin-top: 32px;
+  }
+
+  .start__container {
+    padding: 80px 0;
+  }
+
+  .start__title {
+    font-size: 24px;
+  }
+
+  .start__buttons {
+    flex-direction: column;
+  }
+
+  .start__button--1 {
+    margin-right: 0;
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+
+  .start__button--2 {
+    margin-top: 16px;
+    padding: 12px 24px;
+    font-size: 14px;
+  }
+
+  .footer__columns {
+    justify-content: center;
+  }
+
+  .footer__column {
+    width: auto;
+    padding: 0 16px;
+    text-align: center;
+    align-items: center;
+  }
+
+  .footer__copyright {
+    font-size: 14px;
   }
 }
